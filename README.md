@@ -1,5 +1,7 @@
 # kb.duv0-x.cloud
 
+> **Archivado el 2026-12-06.** Scriba pasó a [Flow](https://github.com/duv0-x/flow) (módulo Base de conocimiento, F5; duv0-x/flow#163). La KB `ia-kb` la sirve ahora Flow en `https://flow.duv0-x.cloud/kb/ia-kb` y su MCP en `https://flow.duv0-x.cloud/mcp`, con el mismo contrato. `kb.duv0-x.cloud` ya no existe.
+
 Instancia de [Scriba](https://github.com/duv0-x/scriba) de Duván Ballén: la base de conocimiento `ia-kb`, escrita por agentes de IA vía MCP y leída en `https://kb.duv0-x.cloud`. Corre en una Raspberry Pi detrás de un túnel de Cloudflare, con Cloudflare Access delante de la web.
 
 Este repo no tiene código de Scriba ni notas. Solo guarda **qué versión corre la instancia, su configuración y cómo se despliega**. Las notas viven en el repo privado `duv0-x/ia-kb`, que Scriba clona y al que empuja sus commits.
